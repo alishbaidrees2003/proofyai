@@ -19,7 +19,7 @@ const sampleScripts = {
   "Social Media Trends":
     "A new TikTok trend is gaining millions of views as creators use AI tools to transform everyday videos.",
   General:
-    "Consumer behavior is changing as people rely more on digital platforms for information, shopping, and entertainment.",
+    "Consumer behavior is changing as people rely  on digital platforms for information, shopping, and entertainment.",
 };
 const CATEGORIES = [
   "Crypto",
